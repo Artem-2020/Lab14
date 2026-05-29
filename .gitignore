@@ -1,0 +1,36 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go artifacts
+bin/
+build/
+dist/
+*.exe
+*.test
+coverage.out
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Generated agro pipeline outputs
+data/raw/*.jsonl
+data/processed/*.parquet
+reports/figures/*.png
